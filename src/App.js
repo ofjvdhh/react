@@ -1,10 +1,14 @@
-import JsxIntro from "./07-jsx-intro";
+import './style.css';
+import { Context } from './ClassRoom/208hooks_context.jsx';
+import BigBoxes from './ClassRoom/209use_context.jsx';
 
 function App() {
   return (
-    <div>
-      <JsxIntro/>
-    </div>
+    <Context.Provider value="React">
+      <div>
+        <BigBoxes />
+      </div>
+    </Context.Provider>
   );
 }
 
